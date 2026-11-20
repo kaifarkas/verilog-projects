@@ -5,6 +5,8 @@
  *we bring an input signal in from the FPGA  *
  *board into a clocked domain, we must do    *
  *this buffering!                            */
+
+// NOT WRITTEN BY ME, JUST USED TO MAKE THE OTHER FILES WORK WITH COUNTERS
  `timescale 1ns /1ps
 module synchronizer(
      output wire OutSignal, 
